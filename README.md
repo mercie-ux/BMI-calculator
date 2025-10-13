@@ -3,6 +3,7 @@
 A simple **BMI (Body Mass Index)** calculator built using **Python** and **Streamlit** to explore how Streamlit’s graphical user interface works.  
 This project demonstrates how to collect user input, perform calculations, and display interactive results in real time.
 
+## [Live URL](https://bmi-calculator-exusb8chf8xerwxg5x6jbf.streamlit.app/)
 ---
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue)
