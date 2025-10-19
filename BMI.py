@@ -1,7 +1,7 @@
 import streamlit as st
 
 #title of the app
-st.title("BMI calculator")
+st.title("Simple BMI calculator")
 
 # Input weight in kilograms
 weight = st.number_input("Enter your weight (kg):c", min_value=0.0, format="%.2f")
